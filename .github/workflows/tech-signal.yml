@@ -11,29 +11,33 @@ on:
       - .github/workflows/tech-signal.yml
 permissions:
   contents: read
+concurrency:
+  group: publishing-checks
+  cancel-in-progress: false
 jobs:
   collect:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - run: python3 scripts/tech_signal.py collect
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: always()
         with:
           name: news-candidates
           path: candidates.json
           retention-days: 7
   verify:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Check editorial deadline and live publication
         run: |
           hour=$(TZ=America/Chicago date +%H)
           if [ "${{ github.event_name }}" = schedule ] && [ "$hour" -lt 08 ]; then
             echo "Pre-editorial collection; verification deferred"
           else
-            python3 scripts/tech_signal.py verify
+            python3 scripts/tech_signal.py validate --require-today
+            python3 scripts/tech_signal.py verify-assets --attempts 12 --delay 30
           fi

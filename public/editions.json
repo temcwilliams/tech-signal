@@ -17,7 +17,7 @@
           },
           {
             "label": "Bloomberg via Yahoo",
-            "url": "https://ca.finance.yahoo.com/news/nvidia-expand-national-security-export-142207747.html/"
+            "url": "https://ca.finance.yahoo.com/news/nvidia-expand-national-security-export-142207747.html"
           }
         ]
       },
@@ -213,6 +213,7 @@
   },
   {
     "date": "2026-11-24",
+    "note": "Retrospective edition covering announcements made November 23.",
     "stories": [
       {
         "category": "Development",
@@ -221,8 +222,8 @@
         "status": "Reported",
         "sources": [
           {
-            "label": "Source",
-            "url": "https://sift.yasint.dev/2026-11-24.html"
+            "label": "Anthropic",
+            "url": "https://claude.com/resources/articles/introducing-claude-ship"
           }
         ],
         "body": "Anthropic is extending its coding tools beyond initial code generation into the review process. Claude Ship brings together automated code review, assistance with pull request maintenance and policy-based approval decisions for GitHub repositories.\n\nThe system is intended to reduce the repetitive work that occurs after a developer opens a pull request. Rather than requiring engineers to manually address every routine check or review comment, agents can help keep changes moving through the development pipeline. Repository policies still determine which changes require human approval, and automated approval does not necessarily mean automatic merging.\n\nFor engineering teams, the important distinction is between delegating routine maintenance and delegating accountability. A successful automated review is not proof that a change is correct or secure. Teams will need to assess review quality, testing coverage and permission boundaries before relying on these tools for production software.\n\nThe reported rollout distinguishes Code Review, described as generally available, from PR Steward and Claude Approvals, which were described as beta features. The steward can assist with failing checks and review feedback, while an approval policy can distinguish routine changes from those needing a person. These are different functions: identifying a problem, proposing a correction and authorizing a change should remain separately auditable. The available reporting does not establish how well the features perform across different repositories."
@@ -234,7 +235,7 @@
         "status": "Confirmed",
         "sources": [
           {
-            "label": "Source",
+            "label": "Cisco Newsroom",
             "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-and-openai-launch-shirudo-a-new-project-to-safeguard-agentic-ai.html"
           }
         ],
@@ -252,7 +253,7 @@
         "status": "Confirmed",
         "sources": [
           {
-            "label": "Source",
+            "label": "NVIDIA",
             "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx"
           },
           {
@@ -270,16 +271,16 @@
       {
         "category": "AI",
         "title": "Anthropic begins public trading",
-        "summary": "InformationWeek reports a major public offering for the AI company.",
+        "summary": "Anthropic's company announcement and independent reporting document its public offering.",
         "status": "Confirmed",
         "sources": [
           {
-            "label": "Source",
+            "label": "Anthropic",
             "url": "https://www.anthropic.com/news/ipo-close"
           },
           {
-            "label": "Associated Press",
-            "url": "https://apnews.com/article/feec0e25b9994b1c86b16329cf770192"
+            "label": "Associated Press via KQED",
+            "url": "https://www.kqed.org/news/12110590/anthropic-begins-trading-in-the-biggest-ipo-on-record-despite-the-many-fears-surrounding-ai"
           }
         ],
         "body": "Anthropic began trading on Nasdaq under the symbol ANT on November 19, following an initial public offering priced at $83 per share. In its subsequent announcement, the company reported approximately $93.5 billion in gross offering proceeds, including shares sold by existing shareholders. A separate private placement brought overall gross proceeds to roughly $119.5 billion.\n\nThe private placement involved several major technology companies, including chip suppliers and cloud providers. These relationships illustrate the interconnected nature of the AI industry, where model developers depend on substantial computing capacity and infrastructure investment.\n\nPublic listing brings additional reporting obligations and market scrutiny to Anthropic. Investors will be looking at revenue growth, infrastructure spending and the company's ability to turn increasing demand for its models into a sustainable business. The amount raised is not equivalent to operating profit, and the offering does not establish whether future investments will generate sufficient returns.\n\nThe initial market reception was volatile. Independent reporting described a first trading price above the offering price, followed by a retreat below that level during the wider technology selloff. This illustrates why offering proceeds, market capitalization and available operating cash should not be treated as interchangeable measures. Future financial disclosures will provide more evidence about the company's operating economics than short-term share-price movements alone."
@@ -296,7 +297,7 @@
         "status": "Confirmed",
         "sources": [
           {
-            "label": "Source",
+            "label": "Microsoft",
             "url": "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/"
           }
         ],
@@ -306,6 +307,7 @@
   },
   {
     "date": "2026-11-16",
+    "note": "The rule was filed for public inspection November 16 and published and effective November 19.",
     "stories": [
       {
         "category": "Hardware",
@@ -314,7 +316,7 @@
         "status": "Confirmed",
         "sources": [
           {
-            "label": "Source",
+            "label": "US Government Publishing Office",
             "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
           }
         ],

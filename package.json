@@ -1,0 +1,19 @@
+{
+  "name": "tech-signal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reliability tests for the TECH SIGNAL static publication",
+  "scripts": {
+    "test": "npm run test:archive && npm run test:browser",
+    "test:archive": "python3 -m unittest discover -s tests -p 'test_*.py' -v",
+    "test:browser": "playwright test",
+    "test:browser:local": "BASE_URL=http://127.0.0.1:4173 playwright test",
+    "test:browser:live": "BASE_URL=https://tech-signal.onrender.com playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1"
+  },
+  "engines": {
+    "node": ">=22 <25"
+  }
+}

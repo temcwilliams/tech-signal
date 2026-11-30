@@ -1,42 +1,90 @@
 name: Browser reliability tests
 on:
   workflow_dispatch:
+  pull_request:
+    paths:
+      - 'public/**'
+      - 'tests/**'
+      - package.json
+      - package-lock.json
+      - playwright.config.cjs
+      - .github/workflows/browser-tests.yml
   push:
     branches: [main]
     paths:
       - 'public/**'
       - 'tests/**'
+      - package.json
+      - package-lock.json
       - playwright.config.cjs
       - .github/workflows/browser-tests.yml
   schedule:
     - cron: '30 15 * * *'
 permissions:
   contents: read
+concurrency:
+  group: browser-tests-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
-  browser:
-    runs-on: ubuntu-latest
+  local:
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: '22'
-      - run: npm install --no-save --package-lock=false @playwright/test@1.56.1
+          cache: npm
+      - run: npm ci
       - run: npx playwright install --with-deps chromium firefox webkit
-      - name: Wait for deployed content
+      - name: Validate archive
+        run: npm run test:archive
+      - name: Test local static site
         run: |
-          for i in $(seq 1 30); do
-            if curl -fsS --max-time 15 "https://tech-signal.onrender.com/index.html?check=$(date +%s)" -o /tmp/live.html && curl -fsS --max-time 15 "https://tech-signal.onrender.com/editions.json?check=$(date +%s)" -o /tmp/live.json && cmp -s /tmp/live.html public/index.html && cmp -s /tmp/live.json public/editions.json; then
-              echo "Live content matches checkout"; exit 0
+          python3 -m http.server 4173 --bind 127.0.0.1 --directory public > /tmp/tech-signal-server.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid"' EXIT
+          for attempt in $(seq 1 20); do
+            curl -fsS --max-time 2 http://127.0.0.1:4173/ >/dev/null && break
+            if [ "$attempt" -eq 20 ]; then
+              cat /tmp/tech-signal-server.log
+              exit 1
             fi
-            sleep 15
+            sleep 1
           done
-          echo "Live deployment does not match checkout"; exit 1
-      - run: npx playwright test
-      - uses: actions/upload-artifact@v4
+          BASE_URL=http://127.0.0.1:4173 npm run test:browser
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: always()
         with:
-          name: browser-test-report
+          name: local-browser-test-report
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 7
+
+  live:
+    if: github.event_name != 'pull_request'
+    needs: local
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - name: Wait for an atomic matching deployment
+        env:
+          LIVE_BASE_URL: https://tech-signal.onrender.com
+        run: python3 scripts/tech_signal.py verify-assets --attempts 30 --delay 15
+      - name: Test live static site
+        run: BASE_URL=https://tech-signal.onrender.com npm run test:browser
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: always()
+        with:
+          name: live-browser-test-report
           path: |
             playwright-report/
             test-results/
