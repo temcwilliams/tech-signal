@@ -1,5 +1,67 @@
 [
   {
+    "date": "2026-11-30",
+    "note": "Partial edition; official NVIDIA announcement and independent reporting; Anthropic policy reported by independent outlets.",
+    "stories": [
+      {
+        "category": "Hardware",
+        "status": "Confirmed",
+        "title": "NVIDIA expands export compliance and GPU location checks",
+        "summary": "NVIDIA announced new compliance leadership and location verification requirements for overseas specialist AI cloud providers.",
+        "why": "Cloud operators may face additional audit obligations.",
+        "body": "NVIDIA announced on November 30 that specialist AI cloud providers outside the United States will be required to use its Fleet Intelligence system for product identity and location verification in government audits. NVIDIA says the system already covers more than 100,000 deployed data-center GPUs.\n\nThe company also announced changes to compliance and security leadership, including a compliance officer reporting to the chief executive and board. These measures address oversight of advanced computing infrastructure and do not establish that every GPU is subject to a new location requirement. Implementation details and effectiveness remain to be assessed.",
+        "sources": [
+          {
+            "label": "NVIDIA",
+            "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Expanded-National-Security-and-Export-Controls-Compliance-Programs/default.aspx"
+          },
+          {
+            "label": "Bloomberg via Yahoo",
+            "url": "https://ca.finance.yahoo.com/news/nvidia-expand-national-security-export-142207747.html/"
+          }
+        ]
+      },
+      {
+        "category": "AI",
+        "status": "Reported by multiple outlets",
+        "title": "Anthropic postpones next model training and introduces waiting period",
+        "summary": "The company plans a training delay and a 14-day restriction on using newly trained models to improve successors.",
+        "why": "Safety and security checks are becoming part of frontier model development schedules.",
+        "body": "Anthropic is delaying the start of its next major training cycle until at least January, according to Reuters and Ars Technica. The company describes the decision as a preventive security measure rather than a response to a specific incident.\n\nA separate experimental policy will delay the use of freshly trained models for research on successor capabilities by two weeks. This is intended to give human oversight more time as AI assistance accelerates research. It is not a claim that current systems can independently create their successors. The eventual release schedule remains uncertain.",
+        "sources": [
+          {
+            "label": "Reuters",
+            "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/"
+          },
+          {
+            "label": "Ars Technica",
+            "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "note": "Retrospective partial edition; independent reporting, primary statement not retrieved.",
+    "stories": [
+      {
+        "category": "Security",
+        "status": "Reported",
+        "title": "Cryptographers establish independent incident review group",
+        "summary": "A new expert group will advise on cryptographic discoveries and disclosure.",
+        "why": "Coordinated disclosure helps organizations prepare for potential weaknesses without amplifying rumors.",
+        "body": "The Cryptography Incident Review Group brings together academic and industry researchers to advise on responsible communication of cryptographic weaknesses. Its formation was reported on November 29.\n\nThe existence of a review group is not proof that any deployed encryption standard has failed. Organizations should distinguish an actual reproducible discovery from social media speculation and follow established security advisories. The group's initial statement was still pending in the reporting reviewed.",
+        "sources": [
+          {
+            "label": "The Block",
+            "url": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "note": "Primary release and independent reporting reviewed; disputed allegations and timing exceptions labeled. Historical entries retained, not reverified.",
     "stories": [
