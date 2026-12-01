@@ -1,5 +1,101 @@
 [
   {
+    "date": "2026-12-01",
+    "note": "Partial edition covering the strongest verified developments from the preceding 24 hours; primary statements and independent reporting reviewed. Company claims and unresolved impact are labeled.",
+    "stories": [
+      {
+        "category": "Security",
+        "status": "Confirmed rollout; impact varies by sign-in risk",
+        "title": "Microsoft adds risk-based anti-bot checks to Entra telephone authentication",
+        "summary": "Some Entra ID users may now be asked to complete a CAPTCHA before Microsoft sends an SMS code or places an authentication call.",
+        "why": "Telephony authentication can be abused at scale, so stopping automated requests before a message or call is sent can reduce fraud and service cost.",
+        "body": "Microsoft has documented a risk-based anti-bot verification step for telephone-based Entra ID sign-ins. When its systems identify elevated risk, a user may need to complete a CAPTCHA before Microsoft sends an SMS code or places a voice call. The company says the safeguard is intended to limit automated abuse, including international revenue-share fraud.\n\nThe change does not mean every multifactor-authentication attempt will show a CAPTCHA, and it does not replace stronger phishing-resistant methods such as passkeys or hardware security keys. Organizations should still review sign-in logs, limit dependence on SMS where practical and make sure legitimate users have recovery options. Independent reporting says Microsoft is rolling the checks out gradually, so tenant behavior may differ during deployment.",
+        "sources": [
+          {
+            "label": "Microsoft Learn",
+            "url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-telephony-risk-based-captcha"
+          },
+          {
+            "label": "BleepingComputer",
+            "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/"
+          }
+        ]
+      },
+      {
+        "category": "AI",
+        "status": "Company announcement independently reported",
+        "title": "AWS expands Quick into an agent-assisted productivity suite",
+        "summary": "Amazon introduced document, spreadsheet and presentation tools designed to work with connected business data and AI agents.",
+        "why": "The release moves AWS closer to Microsoft and Google in workplace software while testing whether agents can safely maintain business documents from live data.",
+        "body": "AWS announced new productivity applications for Quick, its business AI workspace. Quick Docs, Quick Sheets and Quick Slides are designed to connect documents and presentations with company data sources, including Amazon S3 and Aurora, and to let agents update material as underlying information changes. AWS also described integrations with its Kiro development tooling and industry-specific workflows.\n\nReuters reported that the additions put AWS in more direct competition with Microsoft 365 and Google Workspace. That competitive framing is reasonable, but the announcement does not establish equivalent adoption or reliability. Organizations evaluating the tools should test permission boundaries, source accuracy, auditability and what happens when connected data changes unexpectedly before allowing an agent to update important records automatically.",
+        "sources": [
+          {
+            "label": "Amazon Web Services",
+            "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+          },
+          {
+            "label": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/amazons-aws-adds-tools-to-quick-productivity-software-to-rival-google-microsoft-5055098"
+          }
+        ]
+      },
+      {
+        "category": "Security",
+        "status": "Company-confirmed incident; investigation continues",
+        "title": "Turnitin says some names and email addresses may have been exposed",
+        "summary": "Turnitin disclosed unauthorized access to systems supporting several academic-integrity products between October 1 and November 23.",
+        "why": "Even limited identity data can support convincing phishing aimed at students, instructors and university staff.",
+        "body": "Turnitin chief executive Chris Caren told customers that an attacker had unauthorized access to systems supporting Similarity, SimCheck, iThenticate and Turnitin Feedback Studio between October 1 and November 23. The company says names and email addresses belonging to a subset of users may have been accessed. It says it has no indication that student submissions, including papers, were accessed.\n\nThose statements describe the company's current investigation and may change as forensic work continues. Turnitin says the affected products remain operational. Schools and users should rely on notices from Turnitin and their institutions, be cautious with unexpected messages referring to assignments or accounts, and avoid assuming that the absence of evidence today is a final determination of the incident's scope.",
+        "sources": [
+          {
+            "label": "Turnitin customer letter",
+            "url": "https://helpcenter.turnitin.com/hc/en-us/articles/50603173309197-Letter-from-Turnitin-CEO-Chris-Caren-to-customers-on-30-November-2026"
+          },
+          {
+            "label": "BleepingComputer",
+            "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
+          }
+        ]
+      },
+      {
+        "category": "Hardware",
+        "status": "Confirmed regulation; takes effect December 29",
+        "title": "China adds some advanced legged robots to export controls",
+        "summary": "Exporters will need licenses for specified robots and related components that meet technical thresholds or may have military uses.",
+        "why": "Robotics hardware and know-how are becoming part of the same national-security competition already affecting advanced chips and AI infrastructure.",
+        "body": "China announced export controls for certain legged robots and related technologies, with the measures scheduled to take effect on December 29. Reuters and the Associated Press report that covered exports will require licenses rather than face a universal ban. The rules focus on defined technical characteristics and possible military applications; many ordinary robots and some humanoid designs may fall outside the hardware thresholds.\n\nThe controls also cover selected technologies used in components such as dexterous hands, flexible joints and robotic arms. The practical effect will depend on licensing decisions and how authorities interpret the categories. Companies should not treat the announcement as proof that all Chinese robotics hardware is unavailable, but buyers and developers may need additional compliance review and longer procurement timelines.",
+        "sources": [
+          {
+            "label": "Reuters",
+            "url": "https://www.reuters.com/world/china-impose-export-controls-some-legged-robots-related-items-2026-11-30/"
+          },
+          {
+            "label": "Associated Press",
+            "url": "https://apnews.com/article/5c50feae62b29f1343907cf921716242"
+          }
+        ]
+      },
+      {
+        "category": "Development",
+        "status": "Confirmed cancellation; cause described by Valve as review volume",
+        "title": "Valve cancels February 2027 Steam Next Fest as review delays grow",
+        "summary": "Valve says a large increase in games, demos and downloadable content has overwhelmed its review process ahead of the February showcase.",
+        "why": "The cancellation affects launch planning for independent developers who use Next Fest demos to reach players and build wishlists.",
+        "body": "Valve canceled the Steam Next Fest scheduled for February 22 through March 1, 2027. In its Steamworks announcement, the company cited a substantial increase in games and related content and said review delays had become disruptive for developers trying to qualify for the event. Valve says registered games will be deregistered automatically and may remain eligible for a later edition. The June 2027 Next Fest remains scheduled.\n\nIndependent reporting links the increased volume partly to AI-assisted game production, but Valve's own announcement does not identify AI as the cause. The verified conclusion is narrower: submission and review volume exceeded what Valve could handle for February. Developers should check the official eligibility guidance before changing release dates, because releasing a game before a later festival can affect participation.",
+        "sources": [
+          {
+            "label": "Valve Steamworks",
+            "url": "https://store.steampowered.com/news/group/4145017/view/696530069632320391"
+          },
+          {
+            "label": "Ars Technica",
+            "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "note": "Partial edition; official NVIDIA announcement and independent reporting; Anthropic policy reported by independent outlets.",
     "stories": [

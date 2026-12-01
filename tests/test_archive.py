@@ -4,7 +4,10 @@ import os
 import unittest
 from pathlib import Path
 
-os.environ.setdefault("TECH_SIGNAL_DATE", "2026-11-30")
+ARCHIVE_PATH = Path("public/editions.json")
+ARCHIVE = json.loads(ARCHIVE_PATH.read_text(encoding="utf-8"))
+LATEST_EDITION_DATE = ARCHIVE[0]["date"]
+os.environ.setdefault("TECH_SIGNAL_DATE", LATEST_EDITION_DATE)
 
 from scripts.tech_signal import validate_archive  # noqa: E402
 
@@ -12,11 +15,11 @@ from scripts.tech_signal import validate_archive  # noqa: E402
 class ArchiveValidationTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.archive = json.loads(Path("public/editions.json").read_text(encoding="utf-8"))
+        cls.archive = ARCHIVE
 
     def test_current_archive_is_valid(self):
         result = validate_archive(self.archive, require_today=True)
-        self.assertEqual(result[0]["date"], "2026-11-30")
+        self.assertEqual(result[0]["date"], LATEST_EDITION_DATE)
 
     def test_rejects_credential_bearing_source(self):
         archive = copy.deepcopy(self.archive)
