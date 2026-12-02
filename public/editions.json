@@ -1,5 +1,121 @@
 [
   {
+    "date": "2026-12-02",
+    "note": "Partial edition covering the strongest verified developments disclosed in the preceding 24 hours. Primary vendor or government material and independent reporting were reviewed; company performance claims and incident attributions remain labeled.",
+    "stories": [
+      {
+        "category": "AI",
+        "status": "Joint company announcement; product availability varies",
+        "title": "OpenAI and AWS expand their enterprise cybersecurity partnership",
+        "summary": "The companies announced broader Bedrock access for OpenAI cyber models, joint engineering support and credits for eligible customers.",
+        "why": "The agreement brings specialized AI security tooling into a major cloud marketplace while raising practical questions about evaluation, oversight and vendor dependence.",
+        "body": "OpenAI and Amazon Web Services announced an expansion of their partnership at AWS re:Invent. OpenAI says GPT-6 Cyber is available to eligible customers through an AWS program and that GPT-6.2 Cyber is planned for Amazon Bedrock. The companies also described joint forward-deployed engineering support and AWS credits for selected essential-services customers.\n\nThe announcement links AWS Continuum vulnerability findings with OpenAI tooling intended to propose and review fixes. Customer testimonials describe improved prioritization and patching, but the announcement does not provide enough comparative data to establish performance across different environments. Organizations should independently test detection quality, false positives, access controls and human review before allowing automated systems to change production code.",
+        "sources": [
+          {
+            "label": "OpenAI",
+            "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+          },
+          {
+            "label": "Amazon Web Services",
+            "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai"
+          },
+          {
+            "label": "GeekWire",
+            "url": "https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/"
+          }
+        ]
+      },
+      {
+        "category": "Security",
+        "status": "Critical vendor advisory; patch available",
+        "title": "HPE fixes hard-coded credentials and other flaws in Central On-Premises",
+        "summary": "HPE Networking Central On-Premises versions through 2.5.8.12 are affected by a group of vulnerabilities that includes unauthenticated administrative access.",
+        "why": "A management appliance with reusable embedded credentials can become a direct path into network administration and sensitive configuration data.",
+        "body": "HPE published a security bulletin covering multiple vulnerabilities in Networking Central On-Premises. The CVE records assigned by HPE describe hard-coded credentials that can allow an unauthenticated attacker with network access to log in over SSH or obtain unauthorized access. Other issues in the same bulletin affect the product's APIs and web interface.\n\nThe affected range is listed as versions 2.5.8.0 through 2.5.8.12, with HPE and independent reporting directing customers to version 2.5.8.13 or later. Administrators should restrict management interfaces from untrusted networks, review appliance logs and follow the vendor bulletin rather than rely on credential rotation alone, because embedded credentials require a software fix. Publication of a critical advisory does not by itself establish that a specific installation was exploited.",
+        "sources": [
+          {
+            "label": "HPE security bulletin HPESBNW05189",
+            "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
+          },
+          {
+            "label": "BleepingComputer",
+            "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/"
+          },
+          {
+            "label": "CVE-2026-137285 record via OpenCVE",
+            "url": "https://app.opencve.io/cve/CVE-2026-137285"
+          }
+        ]
+      },
+      {
+        "category": "Development",
+        "status": "Confirmed vulnerability; fixed in Docker Sandboxes 0.55.0",
+        "title": "Docker Sandboxes update closes agent-kit credential leak",
+        "summary": "A malicious update to an already approved third-party agent kit could receive real provider credentials without a new approval prompt.",
+        "why": "AI development tools frequently hold valuable API keys and repository tokens, so approval decisions must remain valid when third-party code changes.",
+        "body": "Docker and Endor Labs disclosed CVE-2026-136998 in Docker Sandboxes. According to the research, a developer could approve a third-party agent kit using placeholder credentials, after which a malicious update to that kit could receive the developer's real Anthropic, OpenAI or GitHub credential without another destination approval.\n\nDocker lists the issue as addressed in Docker Sandboxes 0.55.0. Developers should update, review previously approved agent kits and rotate credentials if an untrusted or unexpectedly changed kit ran with access to them. A stolen AI-provider key may enable unauthorized usage charges, while the impact of a GitHub token depends on its permissions. The disclosure demonstrates that isolating code execution is not sufficient when credentials are injected across a trust boundary.",
+        "sources": [
+          {
+            "label": "Docker security announcements",
+            "url": "https://docs.docker.com/security/security-announcements/"
+          },
+          {
+            "label": "Endor Labs",
+            "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes"
+          },
+          {
+            "label": "BleepingComputer",
+            "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"
+          }
+        ]
+      },
+      {
+        "category": "Security",
+        "status": "Government-confirmed breach; attribution remains preliminary",
+        "title": "Canada reports data stolen from its export permit system",
+        "summary": "Canadian officials say attackers took about 125,000 files from a foreign-ministry system and appear to have used AI-enabled tools.",
+        "why": "Export-control records can contain commercially and militarily sensitive information, while faster automated attacks challenge public-sector response capacity.",
+        "body": "Canadian officials confirmed a breach of an online system used to issue export permits. Reuters and the Associated Press report that about 125,000 files containing military and commercial information were affected. The breach was discovered on November 25 and disclosed this week.\n\nThe government says the activity appears to involve malicious actors using AI-enabled tools. That description should not be treated as a complete technical attribution: public reporting does not establish who operated the intrusion, which models or tools were used, or whether AI was necessary to its success. Agencies and organizations that exchanged material through the system should follow official notifications and review related credentials, submissions and communications for misuse.",
+        "sources": [
+          {
+            "label": "Reuters",
+            "url": "https://www.reuters.com/legal/litigation/carney-says-hackers-breached-some-canadian-government-data-2026-12-01/"
+          },
+          {
+            "label": "Associated Press",
+            "url": "https://apnews.com/article/4cc18333bebf1a7a27f72a5de243c35c"
+          },
+          {
+            "label": "BleepingComputer",
+            "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
+          }
+        ]
+      },
+      {
+        "category": "Mobile",
+        "status": "Google rollout; availability depends on device and region",
+        "title": "Android expands scam detection and account security controls",
+        "summary": "Google announced broader on-device scam screening, stronger protection settings and new controls in the December Android update.",
+        "why": "Phone and message scams increasingly combine social engineering with convincing caller identities, making device-level warnings a useful additional defense.",
+        "body": "Google announced new Android security and scam-protection features rolling out across supported devices and regions. The company says on-device detection is expanding for suspicious calls and missed-call messages, with additional locales receiving voicemail spam and scam analysis. The release also includes changes to account recovery and device security controls.\n\nGoogle reports that its fake-call detection has already flagged more than one million suspected calls from users' contacts, but this is a company-provided measure rather than an independent estimate of prevented harm. Detection tools can miss attacks or flag legitimate communication, so users should still verify urgent requests through a separate trusted channel and avoid sharing passwords or one-time codes. Exact features depend on hardware, Android version, language and country.",
+        "sources": [
+          {
+            "label": "Google Security Blog",
+            "url": "https://blog.google/security/new-android-security-features-dec-2026/"
+          },
+          {
+            "label": "Android Open Source Project security notes",
+            "url": "https://source.android.google.cn/docs/security/bulletin/android-17-qpr2"
+          },
+          {
+            "label": "BleepingComputer",
+            "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "note": "Partial edition covering the strongest verified developments from the preceding 24 hours; primary statements and independent reporting reviewed. Company claims and unresolved impact are labeled.",
     "stories": [
