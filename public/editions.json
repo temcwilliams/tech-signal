@@ -1,5 +1,99 @@
 [
   {
+    "date": "2026-12-03",
+    "note": "Partial edition covering the strongest verified developments disclosed in the preceding 24 hours. Primary records and independent reporting were reviewed; vendor performance claims, proposed legislation and incident scope remain clearly labeled.",
+    "stories": [
+      {
+        "category": "Policy",
+        "status": "Government policy announcement; legislation not yet enacted",
+        "title": "UK plans targeted ban on ransomware payments by public bodies and critical infrastructure",
+        "summary": "The UK government says forthcoming legislation will bar covered public-sector and critical-infrastructure organisations from paying ransomware demands.",
+        "why": "The proposal could change incident-response decisions across hospitals, schools, local government and essential services while testing whether payment restrictions reduce attackers' incentives.",
+        "body": "UK Security Minister Dan Jarvis announced the government's intention to introduce a targeted ban on ransomware payments by public-sector bodies and operators of critical national infrastructure. The written statement says organisations outside the ban that choose to pay would have to notify the government within 24 hours.\n\nThis is a policy announcement, not a law already in force. The government has not published a definitive list of every covered organisation, partly for security reasons, and implementation details will depend on the legislation. The plan follows a public consultation and is intended to improve national visibility into ransomware incidents, but the announcement does not prove that a payment ban alone will reduce attacks.",
+        "sources": [
+          {
+            "label": "UK Parliament written statement HCWS533",
+            "url": "https://commonsbusiness.parliament.uk/Document/109523/Pdf?subType=Standard"
+          },
+          {
+            "label": "UK government consultation response",
+            "url": "https://www.gov.uk/government/consultations/ransomware-proposals-to-increase-incident-reporting-and-reduce-payments-to-criminals/outcome/government-response-to-ransomware-legislative-proposals-reducing-payments-to-cyber-criminals-and-increasing-incident-reporting-accessible"
+          },
+          {
+            "label": "BleepingComputer",
+            "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+          }
+        ]
+      },
+      {
+        "category": "AI",
+        "status": "Vendor launch; performance claims await broader independent testing",
+        "title": "Google releases Gemini 4 Live and Live Translate audio models",
+        "summary": "Google launched new real-time voice and translation models across its apps and developer tools, with translation support for more than 70 languages.",
+        "why": "Lower-latency speech models can make assistants and translation more useful, but consent, voice replication, accuracy and availability still need careful evaluation.",
+        "body": "Google announced Gemini 4 Live for voice interaction and Gemini 4 Live Translate for speech-to-speech translation. The company says Gemini 4 Live is available in the Gemini app and developer tools, while Live Translate is rolling out to Google Translate and eligible Google Meet users. It also announced more than 2,000 preset voices for developers.\n\nGoogle reports more than a threefold improvement in time to first audio for Gemini 4 Live and nearly half the initial translation wait for Live Translate compared with its earlier models. Those figures come from Google's own evaluations, not broad independent testing. Custom voice replication is limited to higher-tier API projects and includes consent checks, according to Google; developers should still assess disclosure, impersonation risks, language accuracy and regional availability.",
+        "sources": [
+          {
+            "label": "Google",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+          },
+          {
+            "label": "The Verge",
+            "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+          },
+          {
+            "label": "Ars Technica",
+            "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+          }
+        ]
+      },
+      {
+        "category": "Security",
+        "status": "Company disclosure; investigation and individual notifications ongoing",
+        "title": "Osaic Wealth breach affects more than 3.3 million people",
+        "summary": "Regulatory filings say an unauthorised party accessed Osaic systems in November, exposing personal and financial information for millions of people.",
+        "why": "The combination of identity and account information can support convincing fraud attempts long after the original intrusion is contained.",
+        "body": "Osaic Wealth notified regulators and affected individuals that an unauthorised party accessed certain systems between November 1 and November 9, 2026. State filings report 3,336,120 affected people. The company's sample notice says the involved records may include names, Social Security numbers, account numbers, phone numbers, email addresses and other information previously provided to Osaic.\n\nThe public notices confirm access to data but do not establish that every listed data type was exposed for every person or that the information has been misused. People who receive an official notice should follow its instructions, independently verify communications before responding, monitor financial accounts and credit reports, and be cautious of messages that use accurate personal details to create urgency.",
+        "sources": [
+          {
+            "label": "California Attorney General breach notice",
+            "url": "https://oag.ca.gov/system/files/Osaic%20-%20California%20Notification.pdf"
+          },
+          {
+            "label": "BleepingComputer",
+            "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
+          },
+          {
+            "label": "SecurityWeek",
+            "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
+          }
+        ]
+      },
+      {
+        "category": "Infrastructure",
+        "status": "Company investment announcement; construction and hiring are forward-looking",
+        "title": "Amazon Leo announces nearly $2 billion Washington expansion",
+        "summary": "Amazon's satellite internet unit plans a new Seattle production facility and a Bellevue research and operations campus.",
+        "why": "The expansion would materially increase Amazon's satellite manufacturing capacity as it tries to build a competitive low-Earth-orbit broadband network.",
+        "body": "Amazon Leo announced plans to invest nearly $2 billion in two Washington facilities: a two-story, 700,000-square-foot satellite factory at the Port of Seattle and a research, development and operations campus in Bellevue. Amazon says the factory would more than triple its current satellite production capacity and that the combined expansion would support more than 1,400 jobs.\n\nThe spending, capacity and employment figures are company projections rather than completed results. Independent reporting confirms the announcement and places it in the context of Amazon's effort to expand its low-Earth-orbit broadband constellation. Construction schedules, production output and service availability may change as permits, launches and network deployment progress.",
+        "sources": [
+          {
+            "label": "Amazon",
+            "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-satellite-factory-seattle-bellevue"
+          },
+          {
+            "label": "Reuters",
+            "url": "https://www.reuters.com/business/media-telecom/amazon-leo-invest-nearly-2-billion-washington-expand-satellite-production-2026-12-02/"
+          },
+          {
+            "label": "GeekWire",
+            "url": "https://www.geekwire.com/2026/amazon-plans-nearly-2b-expansion-of-its-leo-satellite-business-with-new-hq-and-factory-in-seattle-region/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "note": "Partial edition covering the strongest verified developments disclosed in the preceding 24 hours. Primary vendor or government material and independent reporting were reviewed; company performance claims and incident attributions remain labeled.",
     "stories": [
