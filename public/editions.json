@@ -1,5 +1,99 @@
 [
   {
+    "date": "2026-12-04",
+    "note": "Partial edition covering the strongest verified developments reported in the preceding 24 hours. Primary company, government and vendor records were checked against independent reporting; changing incident scope, vendor claims and follow-up guidance remain labeled.",
+    "stories": [
+      {
+        "category": "Security",
+        "status": "Company-confirmed incident; exact number of affected people still under investigation",
+        "title": "Woolworths investigates access to customer database holding about 14 million records",
+        "summary": "The Australian retailer says cybercriminals accessed a database containing names, contact details, birth dates and Everyday Rewards card numbers.",
+        "why": "The mix of identity, contact and loyalty-program information can make phishing and account-recovery scams more convincing even when payment details are not involved.",
+        "body": "Woolworths Group disclosed unauthorised access to a customer database containing approximately 14 million Australian member and customer records. The company says accessed fields included names, dates of birth, addresses, email addresses, phone numbers and Everyday Rewards card numbers. It has restricted some access to the rewards app and website while investigating.\n\nThe database size is not the same as a confirmed victim count: Woolworths says it is still determining exactly how many people were affected. The company reported the incident to the Australian Cyber Security Centre and the Office of the Australian Information Commissioner. Customers should use independently verified Woolworths channels, remain cautious about messages using accurate personal details, and avoid sharing passwords or verification codes in response to unsolicited contact.",
+        "sources": [
+          {
+            "label": "Woolworths Group",
+            "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html"
+          },
+          {
+            "label": "Australian Securities Exchange announcement",
+            "url": "https://announcements.asx.com.au/asxpdf/20261204/pdf/077gx3xp5414tp.pdf"
+          },
+          {
+            "label": "ABC News Australia",
+            "url": "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078"
+          }
+        ]
+      },
+      {
+        "category": "Security",
+        "status": "Known exploited vulnerability; vendor remediation available",
+        "title": "Acronis warns backup server flaw is being exploited in targeted attacks",
+        "summary": "CVE-2026-87887 can expose sensitive information from Acronis Backup integrations for cPanel, WHM and Plesk because of an authorization error.",
+        "why": "Backup systems hold valuable data and privileged access, so a confirmed exploitation warning warrants rapid inventory, remediation and review for unexpected changes.",
+        "body": "Acronis disclosed CVE-2026-87887, a high-severity improper-authorization vulnerability affecting its Backup plugin for cPanel and WHM and its Backup extension for Plesk on Linux. The vendor says it detected limited, targeted exploitation against cPanel and WHM deployments. CISA added the flaw to its Known Exploited Vulnerabilities catalog.\n\nAdministrators should follow Acronis advisory SEC-12645 for the exact fixed or rollback build that matches their installed branch; the guidance differs between the 1.9.3 and 1.9.4 cPanel plugin lines and the Plesk extension. They should also review backup settings and pre- or post-command configuration for unauthorised changes. The public advisories confirm exploitation, but they do not identify every target or show that every affected installation was compromised.",
+        "sources": [
+          {
+            "label": "Acronis security advisory SEC-12645",
+            "url": "https://security-advisory.acronis.com/advisories/SEC-12645"
+          },
+          {
+            "label": "CISA Known Exploited Vulnerabilities catalog",
+            "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          },
+          {
+            "label": "SecurityWeek",
+            "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"
+          }
+        ]
+      },
+      {
+        "category": "AI",
+        "status": "Marketplace policy change; enforcement and product coverage may evolve",
+        "title": "Amazon requires advance approval and added safeguards for AI-enabled toys",
+        "summary": "Sellers must provide evidence of privacy compliance, child-focused filtering, parental controls and parental access to delete a child’s data.",
+        "why": "Conversational toys can collect sensitive information and generate unpredictable replies, making retailer screening and parental controls central to child safety and privacy.",
+        "body": "Amazon’s children’s-toy policy now says AI-enabled toys require pre-approval before sale. Sellers must provide evidence that products comply with relevant privacy laws and age-appropriate design codes and include safeguards such as child-focused content filters, parental controls and tools for parents to review and delete their child’s data.\n\nThe policy follows safety testing and advocacy that found some conversational toys could produce inappropriate or dangerous responses. Fairplay says Amazon removed most child-targeted AI chatbot toys from its marketplace; that removal count comes from the advocacy group, while the pre-approval requirement is visible in Amazon’s own seller policy. Approval is a marketplace control, not proof that any AI toy will always respond safely, so families should still review privacy settings, data retention and supervision needs.",
+        "sources": [
+          {
+            "label": "Amazon Seller Central children’s-toy policy",
+            "url": "https://sellercentral.amazon.com/gp/help/external/GKJRA3FRPRKVBJJS?mons_sel_locale=en_US"
+          },
+          {
+            "label": "Fairplay",
+            "url": "https://fairplayforkids.org/breaking-news-amazon-de-lists-ai-chatbot-toys-for-children/"
+          },
+          {
+            "label": "The Verge",
+            "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
+          }
+        ]
+      },
+      {
+        "category": "Security",
+        "status": "Government follow-up guidance; NSA advisory was issued December 2",
+        "title": "NIST backs post-quantum standards as agencies urge faster migration",
+        "summary": "NIST says recent cryptographic research does not undermine its post-quantum standards, while the NSA is urging organisations to inventory and replace vulnerable public-key systems.",
+        "why": "Cryptography migrations take years, and data stolen now may remain valuable long enough for future advances to threaten older encryption.",
+        "body": "NIST responded on December 3 to recent research discussed by Anthropic and the NSA, saying it remains confident in the security of its post-quantum cryptography standards. It urged organisations to use existing migration guidance and accelerate the move away from vulnerable public-key cryptography.\n\nThe response follows an NSA advisory issued December 2 that lays out immediate steps for National Security System owners, including identifying stakeholders, inventorying cryptographic use, prioritising systems and implementing approved post-quantum protections. The urgency is government guidance rather than evidence that current NIST post-quantum standards have been broken; NIST explicitly says the reported research does not change its confidence in those standards.",
+        "sources": [
+          {
+            "label": "National Institute of Standards and Technology",
+            "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security"
+          },
+          {
+            "label": "National Security Agency",
+            "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+          },
+          {
+            "label": "Ars Technica",
+            "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "note": "Partial edition covering the strongest verified developments disclosed in the preceding 24 hours. Primary records and independent reporting were reviewed; vendor performance claims, proposed legislation and incident scope remain clearly labeled.",
     "stories": [
